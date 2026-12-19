@@ -1,14 +1,14 @@
 #!/usr/bin/tclsh
 
 set arch "noarch"
-set base "tklib-0.9_git20261004"
+set base "tklib-0.9_git20261214"
 
 set var2 [list git clone https://github.com/tcltk/tklib.git $base]
 exec >@stdout 2>@stderr {*}$var2
 
 cd $base
 
-set var2 [list git checkout b9f737163cd02f5b243df6c3342fa26e710ab898]
+set var2 [list git checkout ffc1819792caa43cc9013c4b1c9b51f1eaa1e4e9]
 exec >@stdout 2>@stderr {*}$var2
 
 set var2 [list git reset --hard]

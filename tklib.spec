@@ -6,7 +6,7 @@ Name:           tklib
 Url:            https://core.tcl-lang.org/tklib
 BuildRequires:  tcl >= 8.6.1
 BuildRequires:  sed
-Version:        0.9_git20261004
+Version:        0.9_git20261214
 Release:        0
 BuildRoot:      %{_tmppath}/%{name}-%{version}-build
 Summary:        The standard Tk library
